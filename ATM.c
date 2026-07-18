@@ -90,6 +90,8 @@ void main(){
     printf("\nGO BACK TO MAIN MENU (Y/N) : ");
     scanf(" %c",&menu);
     } while (menu!='N'&& menu!='n');
+    printf("\nLOGOUT WINDOW\n");
+    printf("\nTIP (TO GO BACK TO LOGIN WINDOW PRESS Y || TO EXIT PRESS N)\n");
     printf("\nLOGOUT(Y/N) : ");
     scanf(" %c",&logout);
 } while (logout!='N'&& logout!='n');
